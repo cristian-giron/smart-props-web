@@ -1,0 +1,38 @@
+[
+  {
+    "id": "CB077",
+    "nombre": "CABLE T.C - IPH MOVISUN IC-10",
+    "precio": 22000,
+    "descripcion": "El Cable Tipo C a Lightning Movisun IC-10 ofrece carga turbo de 27W, transmisión de datos y protección de corriente, con 200 fibras de cobre, recubrimiento siliconado y resistencia a 5.000 oscilaciones. Ideal para iPhones con entrada Lightning.",
+    "stock": 21,
+    "imagen": "/images/cable-movisun.jpg",
+    "categoria": "Cables"
+  },
+  {
+    "id": "CACE030",
+    "nombre": "CARGADOR TIPO C MOVISUN",
+    "precio": 48000,
+    "descripcion": "El cargador Movisun MPD-88 Tipo C es un accesorio extraordinariamente práctico, moderno y resistente, diseñado para quienes buscan una solución de carga rápida, estable y completamente confiable en su rutina diaria. Su estructura compacta y elegante en color negro transmite solidez y profesionalismo, mientras que su avanzado sistema de carga turbo ofrece una potencia impresionante capaz de recargar tus dispositivos en menos tiempo de lo que imaginas. Gracias a su entrada universal AC100-240V y su versátil salida con puerto USB y conexión Tipo C compatible con Android e iOS, este cargador se convierte en un aliado indispensable para teléfonos, tablets y una amplia variedad de equipos. Su cable metálico y acordonado aporta una durabilidad superior, brindando una sensación de robustez y resistencia que destaca frente a cargadores tradicionales. Además, su completo sistema de protección contra cortocircuitos, sobrepotencia, sobrevoltaje, sobrecorriente y sobrecalentamiento garantiza un uso seguro en todo momento. El cargador Movisun MPD-88 combina eficiencia, estilo y seguridad en un único dispositivo diseñado para ofrecer una experiencia de carga excepcional.",
+    "stock": 13,
+    "imagen": "/images/cargador-movisun.jpg",
+    "categoria": "Cargadores"
+  },
+  {
+    "id": "AUDI169",
+    "nombre": "AUDÍFONOS MOVISUN",
+    "precio": 25000,
+    "descripcion": "Son audífonos diseñados para dispositivos modernos que han eliminado el puerto tradicional de audio.",
+    "stock": 5,
+    "imagen": "Documents\\Docs_SmartProps_web\\Fotosproducs",
+    "categoria": "Audio"
+  },
+  {
+    "id": "VARI163",
+    "nombre": "CALCULADORA CIENTÍFICA",
+    "precio": 65000,
+    "descripcion": "La calculadora referencia 350 Ms de Casio, permite realizar cálculos fraccionarios, combinación y permutación, 9 variables, editor de datos STAT edición y visualización en retroceso de los datos. 240 funciones, S-V.P.A.M. (Método algebraico con perfecta visualización)",
+    "stock": 1,
+    "imagen": "/images/calculadora.jpg",
+    "categoria": "Variedades"
+  }
+]
