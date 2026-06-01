@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-// 👇 PASO A: Aquí importamos tu nuevo componente
 import Navbar from "./components/Navbar";
+import { CartProvider } from "@/context/CartContext";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -19,12 +19,12 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body className={inter.className}>
-        {/* 👇 PASO B: Lo colocas justo aquí, antes del children */}
-        <Navbar /> 
-        
-        <main>
-          {children}
-        </main>
+        <CartProvider>
+          <Navbar />
+          <main>
+            {children}
+          </main>
+        </CartProvider>
       </body>
     </html>
   );

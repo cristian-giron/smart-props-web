@@ -23,7 +23,7 @@
     "precio": 25000,
     "descripcion": "Son audífonos diseñados para dispositivos modernos que han eliminado el puerto tradicional de audio.",
     "stock": 5,
-    "imagen": "Documents\\Docs_SmartProps_web\\Fotosproducs",
+   "imagen": "/images/audifonos-movisun.jpg",
     "categoria": "Audio"
   },
   {
